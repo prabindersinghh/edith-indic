@@ -1,0 +1,16 @@
+{
+ "ownerSlug": "prabindersingh",
+ "modelSlug": "edith-indic-2b",
+ "instanceSlug": "default",
+ "framework": "transformers",
+ "overview": "EDITH-Indic-2B merged weights (bf16) plus the LoRA adapter in adapter/. Spoken command in Hindi, Punjabi, Hinglish or English -> one JSON action from EDITH's 17-action contract.",
+ "usage": "See https://github.com/prabindersinghh/edith-indic#try-it. Prompt: 'EDITH action. Reply with one JSON action only.\nUser: <command>' as one user turn in the Qwen chat template with enable_thinking=False; greedy decoding, max 96 new tokens.",
+ "licenseName": "Apache 2.0",
+ "fineTunable": true,
+ "trainingData": [
+  "https://www.kaggle.com/datasets/prabindersingh/edith-indic-actions"
+ ],
+ "modelInstanceType": "BaseModelVariant",
+ "baseModelInstanceId": 0,
+ "externalBaseModelUrl": "https://huggingface.co/Qwen/Qwen3.5-2B"
+}
