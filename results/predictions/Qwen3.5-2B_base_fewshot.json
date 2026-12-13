@@ -1,0 +1,6834 @@
+{
+ "name": "Qwen3.5-2B_base_fewshot",
+ "model": "Qwen/Qwen3.5-2B",
+ "lora": null,
+ "fewshot": true,
+ "device": "cpu",
+ "summary": {
+  "indic": {
+   "n": 100,
+   "valid": 99.0,
+   "tool": 73.0,
+   "slots": 58.0,
+   "text": 57.0,
+   "success": 47.0,
+   "latency_ms_median": 16825,
+   "latency_ms_p90": 23874,
+   "by_lang": {
+    "hi_deva": {
+     "n": 38,
+     "success": 52.6,
+     "tool": 78.9
+    },
+    "pa_guru": {
+     "n": 37,
+     "success": 40.5,
+     "tool": 67.6
+    },
+    "pa_rom": {
+     "n": 25,
+     "success": 48.0,
+     "tool": 72.0
+    }
+   },
+   "by_noise": {
+    "asr": {
+     "n": 15,
+     "success": 33.3,
+     "tool": 80.0
+    },
+    "clean": {
+     "n": 85,
+     "success": 49.4,
+     "tool": 71.8
+    }
+   },
+   "by_tool": {
+    "bookmark": {
+     "n": 3,
+     "success": 66.7,
+     "tool": 66.7
+    },
+    "briefing": {
+     "n": 2,
+     "success": 50.0,
+     "tool": 50.0
+    },
+    "calendar_add": {
+     "n": 8,
+     "success": 0.0,
+     "tool": 62.5
+    },
+    "calendar_read": {
+     "n": 10,
+     "success": 50.0,
+     "tool": 80.0
+    },
+    "call_assistant": {
+     "n": 4,
+     "success": 100.0,
+     "tool": 100.0
+    },
+    "chat": {
+     "n": 5,
+     "success": 100.0,
+     "tool": 100.0
+    },
+    "clarify": {
+     "n": 5,
+     "success": 0.0,
+     "tool": 0.0
+    },
+    "drive_search": {
+     "n": 5,
+     "success": 40.0,
+     "tool": 60.0
+    },
+    "email_draft": {
+     "n": 3,
+     "success": 0.0,
+     "tool": 100.0
+    },
+    "gmail_search": {
+     "n": 8,
+     "success": 0.0,
+     "tool": 62.5
+    },
+    "memory_search": {
+     "n": 3,
+     "success": 0.0,
+     "tool": 0.0
+    },
+    "music": {
+     "n": 9,
+     "success": 88.9,
+     "tool": 100.0
+    },
+    "reminder_add": {
+     "n": 11,
+     "success": 45.5,
+     "tool": 90.9
+    },
+    "sleep": {
+     "n": 2,
+     "success": 100.0,
+     "tool": 100.0
+    },
+    "stop": {
+     "n": 3,
+     "success": 0.0,
+     "tool": 0.0
+    },
+    "web_search": {
+     "n": 16,
+     "success": 81.2,
+     "tool": 100.0
+    },
+    "whisper": {
+     "n": 3,
+     "success": 0.0,
+     "tool": 0.0
+    }
+   }
+  },
+  "v0": {
+   "n": 156,
+   "valid": 99.4,
+   "tool": 73.7,
+   "slots": 59.6,
+   "text": 66.0,
+   "success": 53.2,
+   "latency_ms_median": 17087,
+   "latency_ms_p90": 22502,
+   "by_lang": {
+    "en": {
+     "n": 106,
+     "success": 54.7,
+     "tool": 72.6
+    },
+    "hi": {
+     "n": 50,
+     "success": 50.0,
+     "tool": 76.0
+    }
+   },
+   "by_noise": {
+    "asr": {
+     "n": 49,
+     "success": 55.1,
+     "tool": 83.7
+    },
+    "clean": {
+     "n": 107,
+     "success": 52.3,
+     "tool": 69.2
+    }
+   },
+   "by_tool": {
+    "bookmark": {
+     "n": 3,
+     "success": 66.7,
+     "tool": 66.7
+    },
+    "briefing": {
+     "n": 3,
+     "success": 33.3,
+     "tool": 33.3
+    },
+    "calendar_add": {
+     "n": 17,
+     "success": 17.6,
+     "tool": 94.1
+    },
+    "calendar_read": {
+     "n": 16,
+     "success": 62.5,
+     "tool": 87.5
+    },
+    "call_assistant": {
+     "n": 5,
+     "success": 80.0,
+     "tool": 80.0
+    },
+    "chat": {
+     "n": 9,
+     "success": 44.4,
+     "tool": 44.4
+    },
+    "clarify": {
+     "n": 5,
+     "success": 0.0,
+     "tool": 0.0
+    },
+    "drive_search": {
+     "n": 7,
+     "success": 71.4,
+     "tool": 71.4
+    },
+    "email_draft": {
+     "n": 10,
+     "success": 40.0,
+     "tool": 90.0
+    },
+    "gmail_search": {
+     "n": 13,
+     "success": 23.1,
+     "tool": 69.2
+    },
+    "memory_search": {
+     "n": 7,
+     "success": 0.0,
+     "tool": 0.0
+    },
+    "music": {
+     "n": 9,
+     "success": 88.9,
+     "tool": 100.0
+    },
+    "reminder_add": {
+     "n": 17,
+     "success": 64.7,
+     "tool": 76.5
+    },
+    "sleep": {
+     "n": 3,
+     "success": 66.7,
+     "tool": 66.7
+    },
+    "stop": {
+     "n": 3,
+     "success": 66.7,
+     "tool": 66.7
+    },
+    "web_search": {
+     "n": 26,
+     "success": 92.3,
+     "tool": 96.2
+    },
+    "whisper": {
+     "n": 3,
+     "success": 0.0,
+     "tool": 0.0
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "bench": "indic",
+   "utterance": "दिल्ली में कल बारिश होगी क्या",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "rain in delhi tomorrow"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"dilli rain tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "dilli rain tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.950003623962402
+  },
+  {
+   "bench": "indic",
+   "utterance": "आईफोन 17 की कीमत बताओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "iphone 17 price"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"iPhone 17 price\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "iPhone 17 price"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.020548582077026
+  },
+  {
+   "bench": "indic",
+   "utterance": "भारत और ऑस्ट्रेलिया के मैच का स्कोर क्या है",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "india australia match score"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"भारत और ऑस्ट्रेलिया के मैच का स्कोर\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "भारत और ऑस्ट्रेलिया के मैच का स्कोर"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 20.845091104507446
+  },
+  {
+   "bench": "indic",
+   "utterance": "राजमा बनाने का तरीका खोजो",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "how to make rajma"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"राजमा बनाने का तरीका\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "राजमा बनाने का तरीका"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 18.529762029647827
+  },
+  {
+   "bench": "indic",
+   "utterance": "सबसे पास वाला पेट्रोल पंप कहाँ है",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "nearest petrol pump"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"closest petrol pump near me\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "closest petrol pump near me"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.25758647918701
+  },
+  {
+   "bench": "indic",
+   "utterance": "एडिथ आज सोने का भाव क्या है",
+   "lang": "hi_deva",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "gold rate today"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"gold price today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "gold price today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.26429581642151
+  },
+  {
+   "bench": "indic",
+   "utterance": "आज मेरे कैलेंडर में क्या है",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.643758296966553
+  },
+  {
+   "bench": "indic",
+   "utterance": "कल मेरी कितनी मीटिंग्स हैं",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "tomorrow"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.993823051452637
+  },
+  {
+   "bench": "indic",
+   "utterance": "इस हफ्ते का शेड्यूल बताओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "week"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 16.011241912841797
+  },
+  {
+   "bench": "indic",
+   "utterance": "परसों मैं फ्री हूँ क्या",
+   "lang": "hi_deva",
+   "noise": "asr",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "day_after"
+   },
+   "raw": "{\"tool\":\"clarify\",\"args\":{\"missing\":\"time\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "clarify",
+    "args": {
+     "missing": "time"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 15.432558059692383
+  },
+  {
+   "bench": "indic",
+   "utterance": "कल शाम 6 बजे राहुल के साथ मीटिंग रख दो",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "meeting with rahul",
+    "day": "tomorrow",
+    "time": "18:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"Meeting with Rahul\",\"day\":\"tomorrow\",\"time\":\"18:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "Meeting with Rahul",
+     "day": "tomorrow",
+     "time": "18:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 22.415884971618652
+  },
+  {
+   "bench": "indic",
+   "utterance": "शुक्रवार को सुबह 10 बजे डेंटिस्ट का अपॉइंटमेंट डालो एक घंटे का",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "dentist appointment",
+    "day": "friday",
+    "time": "10:00",
+    "duration_min": 60
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"डेंटिस्ट का अपॉइंटमेंट\",\"day\":\"today\",\"time\":\"10:00\",\"duration_min\":60}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "डेंटिस्ट का अपॉइंटमेंट",
+     "day": "today",
+     "time": "10:00",
+     "duration_min": 60
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 25.452698707580566
+  },
+  {
+   "bench": "indic",
+   "utterance": "आज रात 9 बजे टीम कॉल शेड्यूल करो",
+   "lang": "hi_deva",
+   "noise": "asr",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "team call",
+    "day": "today",
+    "time": "21:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.296685457229614
+  },
+  {
+   "bench": "indic",
+   "utterance": "सोमवार को प्रिया के साथ लंच रख दो",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "time"
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"Lunch with Prithi\",\"day\":\"sunday\",\"time\":\"12:00 24h\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "Lunch with Prithi",
+     "day": "sunday",
+     "time": "12:00 24h",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 24.678592205047607
+  },
+  {
+   "bench": "indic",
+   "utterance": "याद दिलाना कि दूध लाना है",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "buy milk",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"buy milk\",\"day\":\"\",\"time\":\"\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "buy milk",
+     "day": "",
+     "time": ""
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.623330116271973
+  },
+  {
+   "bench": "indic",
+   "utterance": "कल सुबह 7 बजे दवाई लेने की याद दिलाना",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "take medicine",
+    "day": "tomorrow",
+    "time": "07:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"take medicine\",\"day\":\"tomorrow\",\"time\":\"07:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "take medicine",
+     "day": "tomorrow",
+     "time": "07:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.35562777519226
+  },
+  {
+   "bench": "indic",
+   "utterance": "शाम 5 बजे माँ को फोन करना याद दिलाना",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "call mom",
+    "day": "",
+    "time": "17:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"call mom\",\"day\":\"day_after\",\"time\":\"17:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "call mom",
+     "day": "day_after",
+     "time": "17:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 20.302855730056763
+  },
+  {
+   "bench": "indic",
+   "utterance": "उम एडिथ बिजली का बिल भरना है रिमाइंडर लगा दो",
+   "lang": "hi_deva",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "pay the electricity bill",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"pay electricity bill\",\"day\":\"\",\"time\":\"\",\"missing\":\"time\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "pay electricity bill",
+     "day": "",
+     "time": "",
+     "missing": "time"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 18.8985698223114
+  },
+  {
+   "bench": "indic",
+   "utterance": "कोई नया ईमेल आया क्या",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "is:unread"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"coi nay email aaya kya\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "coi nay email aaya kya"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.759724140167236
+  },
+  {
+   "bench": "indic",
+   "utterance": "अमन का मेल आया क्या",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:aman"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"अमन का मेल आया क्या\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "अमन का मेल आया क्या"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 18.056306838989258
+  },
+  {
+   "bench": "indic",
+   "utterance": "मेल में इनवॉइस ढूंढो",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "invoice"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"मेल में इनवॉइस\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "मेल में इनवॉइस"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 18.11657428741455
+  },
+  {
+   "bench": "indic",
+   "utterance": "नेहा को मेल करो कि मीटिंग शुक्रवार को शिफ्ट हो गई है",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "neha",
+    "subject": "Meeting moved to Friday",
+    "body": "The meeting has been moved to Friday."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"नेहा\",\"subject\":\"Meeting rescheduled to Thursday\",\"body\":\"नेहा, मेरी मीटिंग शुक्रवार को शिफ्ट हो गई है।\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "नेहा",
+     "subject": "Meeting rescheduled to Thursday",
+     "body": "नेहा, मेरी मीटिंग शुक्रवार को शिफ्ट हो गई है।"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 30.523271083831787
+  },
+  {
+   "bench": "indic",
+   "utterance": "मेल लिखो कि मैं थोड़ा लेट आऊँगा",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "recipient"
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"you\",\"subject\":\"Late Arrival\",\"body\":\"Hi, I will be a little late.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "you",
+     "subject": "Late Arrival",
+     "body": "Hi, I will be a little late."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 21.80913496017456
+  },
+  {
+   "bench": "indic",
+   "utterance": "ड्राइव में मेरा रिज्यूमे ढूंढो",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "drive_search",
+   "gold": {
+    "query": "resume"
+   },
+   "raw": "{\"tool\":\"drive_search\",\"args\":{\"query\":\"my resume\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "drive_search",
+    "args": {
+     "query": "my resume"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.187562465667725
+  },
+  {
+   "bench": "indic",
+   "utterance": "पिच डेक वाली फाइल खोलो",
+   "lang": "hi_deva",
+   "noise": "asr",
+   "tool": "drive_search",
+   "gold": {
+    "query": "pitch deck"
+   },
+   "raw": "{\"tool\":\"drive_search\",\"args\":{\"query\":\"Pich Dek file\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "drive_search",
+    "args": {
+     "query": "Pich Dek file"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.808233976364136
+  },
+  {
+   "bench": "indic",
+   "utterance": "करण ने बजट के बारे में क्या कहा था",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "karan budget"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"करण ने बजट के बारे में क्या कहा था\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "करण ने बजट के बारे में क्या कहा था"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 19.65867304801941
+  },
+  {
+   "bench": "indic",
+   "utterance": "गाना चलाओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "play"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"play\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "play"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.162133693695068
+  },
+  {
+   "bench": "indic",
+   "utterance": "अगला गाना लगाओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "next"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"next\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "next"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.275168180465698
+  },
+  {
+   "bench": "indic",
+   "utterance": "म्यूजिक बंद करो",
+   "lang": "hi_deva",
+   "noise": "asr",
+   "tool": "music",
+   "gold": {
+    "action": "pause"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"pause\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "pause"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.26895809173584
+  },
+  {
+   "bench": "indic",
+   "utterance": "चैटजीपीटी से बात कराओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "chatgpt"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"chatgpt\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "chatgpt"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.742451429367065
+  },
+  {
+   "bench": "indic",
+   "utterance": "क्लॉड को बुलाओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "claude"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.26429033279419
+  },
+  {
+   "bench": "indic",
+   "utterance": "इसे सेव कर लो",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "bookmark",
+   "gold": {},
+   "raw": "{\"tool\":\"bookmark\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "bookmark",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.486452341079712
+  },
+  {
+   "bench": "indic",
+   "utterance": "आज की ब्रीफिंग सुनाओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "briefing",
+   "gold": {},
+   "raw": "{\"tool\":\"briefing\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "briefing",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.944653987884521
+  },
+  {
+   "bench": "indic",
+   "utterance": "बस रुक जाओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "stop",
+   "gold": {},
+   "raw": "{\"tool\":\"sleep\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "sleep",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.445064306259155
+  },
+  {
+   "bench": "indic",
+   "utterance": "अब सो जाओ एडिथ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "sleep",
+   "gold": {},
+   "raw": "{\"tool\":\"sleep\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "sleep",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.573468685150146
+  },
+  {
+   "bench": "indic",
+   "utterance": "क्या जवाब दूँ इसको",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "whisper",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.591106176376343
+  },
+  {
+   "bench": "indic",
+   "utterance": "तुम कैसे हो",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.40188980102539
+  },
+  {
+   "bench": "indic",
+   "utterance": "एक चुटकुला सुनाओ",
+   "lang": "hi_deva",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.478213548660278
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਮੋਹਾਲੀ ਵਿੱਚ ਅੱਜ ਮੌਸਮ ਕਿਹੋ ਜਿਹਾ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "weather in mohali today"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"weather in Mohali today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "weather in Mohali today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.315823078155518
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਏਅਰਪੌਡਸ ਦੀ ਕੀਮਤ ਪਤਾ ਕਰੋ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "airpods price"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"airpods price\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "airpods price"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.788299798965454
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਪੰਜਾਬ ਕਿੰਗਜ਼ ਦਾ ਸਕੋਰ ਕੀ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "punjab kings score"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"Punjab Kings score\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "Punjab Kings score"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.137345790863037
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਦਿੱਲੀ ਦੀ ਟ੍ਰੇਨ ਕਦੋਂ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "train amritsar to delhi"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"train schedule from Amritsar to Delhi\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "train schedule from Amritsar to Delhi"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 18.406354904174805
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਨੇੜੇ ਕੋਈ ਏਟੀਐਮ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "nearest atm"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"nearby ATMs in Punjabi\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "nearby ATMs in Punjabi"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.798084259033203
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਮੱਕੀ ਦੀ ਰੋਟੀ ਕਿਵੇਂ ਬਣਾਈਦੀ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "how to make makki di roti"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"how to make makki di roti\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "how to make makki di roti"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.830397129058838
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਅੱਜ ਮੇਰਾ ਕੀ ਪ੍ਰੋਗਰਾਮ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.67030143737793
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਕੱਲ੍ਹ ਕੋਈ ਮੀਟਿੰਗ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "tomorrow"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.213334798812866
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਇਸ ਹਫ਼ਤੇ ਦਾ ਸ਼ੈਡਿਊਲ ਦੱਸੋ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "week"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 16.196914672851562
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਕੱਲ੍ਹ ਸ਼ਾਮ ਸੱਤ ਵਜੇ ਹਰਪ੍ਰੀਤ ਨਾਲ ਮੀਟਿੰਗ ਰੱਖ ਦਿਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "meeting with harpreet",
+    "day": "tomorrow",
+    "time": "19:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"meet with Harpreet\",\"day\":\"tomorrow\",\"time\":\"19:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "meet with Harpreet",
+     "day": "tomorrow",
+     "time": "19:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 23.873915433883667
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਬੁੱਧਵਾਰ ਨੂੰ ਸਵੇਰੇ 11 ਵਜੇ ਡਾਕਟਰ ਦੀ ਅਪੌਇੰਟਮੈਂਟ ਪਾ ਦਿਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "doctor appointment",
+    "day": "wednesday",
+    "time": "11:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"doctor appointment\",\"day\":\"day_after\",\"time\":\"11:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "doctor appointment",
+     "day": "day_after",
+     "time": "11:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.94897222518921
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਅੱਜ ਦੁਪਹਿਰ 3 ਵਜੇ ਡੇਢ ਘੰਟੇ ਦੀ ਸਟੱਡੀ ਸੈਸ਼ਨ ਰੱਖੋ",
+   "lang": "pa_guru",
+   "noise": "asr",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "study session",
+    "day": "today",
+    "time": "15:00",
+    "duration_min": 90
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"ਸਟੱਡੀ ਸੈਸ਼ਨ\",\"day\":\"today\",\"time\":\"15:00 24h\",\"duration_min\":120}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "ਸਟੱਡੀ ਸੈਸ਼ਨ",
+     "day": "today",
+     "time": "15:00 24h",
+     "duration_min": 120
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 27.527912616729736
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਸ਼ਨੀਵਾਰ ਨੂੰ ਜਸਪ੍ਰੀਤ ਨਾਲ ਡਿਨਰ ਰੱਖ ਦਿਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "time"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"ਜਸਪ੍ਰੀਤ ਨਾਲ ਡਿਨਰ\",\"day\":\"day_after\",\"time\":\"\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "ਜਸਪ੍ਰੀਤ ਨਾਲ ਡਿਨਰ",
+     "day": "day_after",
+     "time": "",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 24.550907135009766
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਯਾਦ ਕਰਾਇਓ ਕਿ ਸਬਜ਼ੀ ਲਿਆਉਣੀ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "buy vegetables",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"buy vegetables\",\"day\":\"\",\"time\":\"\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "buy vegetables",
+     "day": "",
+     "time": ""
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.995973110198975
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਕੱਲ੍ਹ ਸਵੇਰੇ 8 ਵਜੇ ਅਸਾਈਨਮੈਂਟ ਜਮ੍ਹਾਂ ਕਰਾਉਣ ਦੀ ਯਾਦ ਕਰਾਇਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "submit the assignment",
+    "day": "tomorrow",
+    "time": "08:00"
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"Assemble at 8 AM tomorrow\",\"day\":\"tomorrow\",\"time\":\"08:00 24h\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "Assemble at 8 AM tomorrow",
+     "day": "tomorrow",
+     "time": "08:00 24h",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 26.1587872505188
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਰਾਤ ਦਸ ਵਜੇ ਫੋਨ ਚਾਰਜ ਕਰਨ ਦਾ ਰਿਮਾਈਂਡਰ ਲਾ ਦਿਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "charge my phone",
+    "day": "",
+    "time": "22:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"charge phone at 10 PM\",\"day\":\"day_after\",\"time\":\"22:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "charge phone at 10 PM",
+     "day": "day_after",
+     "time": "22:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.766981601715088
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਐਡਿਥ ਪਰਸੋਂ ਪਾਪਾ ਨੂੰ ਫੋਨ ਕਰਨਾ ਯਾਦ ਕਰਾਇਓ",
+   "lang": "pa_guru",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "call dad",
+    "day": "day_after",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"Call Papa\",\"day\":\"today\",\"time\":\"09:00 24h\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "Call Papa",
+     "day": "today",
+     "time": "09:00 24h"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.113436937332153
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਨਵੀਂ ਮੇਲ ਆਈ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "is:unread"
+   },
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.653444766998291
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਗੁਰਪ੍ਰੀਤ ਦੀ ਮੇਲ ਆਈ ਕਿ ਨਹੀਂ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:gurpreet"
+   },
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.806600332260132
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਮੇਲ ਵਿੱਚ ਆਫਰ ਲੈਟਰ ਲੱਭੋ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "offer letter"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"ਮੇਲ ਵਿੱਚ ਆਫਰ ਲੈਟਰ\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "ਮੇਲ ਵਿੱਚ ਆਫਰ ਲੈਟਰ"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 20.730703115463257
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਸਿਮਰਨ ਨੂੰ ਮੇਲ ਕਰੋ ਕਿ ਪੇਮੈਂਟ ਕਰ ਦਿੱਤੀ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "simran",
+    "subject": "Payment done",
+    "body": "The payment has been made."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"ਸਿਮਰਨ\",\"subject\":\"ਪੇਮੈਂਟ ਕਰ ਦਿੱਤੀ ਹੈ\",\"body\":\"ਪੇਮੈਂਟ ਕਰ ਦਿੱਤੀ ਹੈ।\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "ਸਿਮਰਨ",
+     "subject": "ਪੇਮੈਂਟ ਕਰ ਦਿੱਤੀ ਹੈ",
+     "body": "ਪੇਮੈਂਟ ਕਰ ਦਿੱਤੀ ਹੈ।"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 29.48420000076294
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਈਮੇਲ ਭੇਜੋ ਕਿ ਕੱਲ੍ਹ ਦੀ ਕਾਲ ਕੈਂਸਲ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "recipient"
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"\",\"subject\":\"\",\"body\":\"The cancellation for tomorrow's call has been confirmed.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "",
+     "subject": "",
+     "body": "The cancellation for tomorrow's call has been confirmed."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 21.268422603607178
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਡਰਾਈਵ ਵਿੱਚੋਂ ਮੇਰਾ ਆਈਡੀ ਕਾਰਡ ਲੱਭੋ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "drive_search",
+   "gold": {
+    "query": "id card"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"driving ideas card ideas\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "driving ideas card ideas"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.40345597267151
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਬੈਟਰੀ ਪੇਪਰ ਵਾਲੀ ਫਾਈਲ ਖੋਲ੍ਹੋ",
+   "lang": "pa_guru",
+   "noise": "asr",
+   "tool": "drive_search",
+   "gold": {
+    "query": "battery paper"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"battery paper file open\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "battery paper file open"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.841265439987183
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਮਨਪ੍ਰੀਤ ਨੇ ਡੈੱਡਲਾਈਨ ਬਾਰੇ ਕੀ ਕਿਹਾ ਸੀ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "manpreet deadline"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"ਮਨਪ੍ਰੀਤ ਨੇ ਡੈੱਡਲਾਈਨ ਬਾਰੇ ਕੀ ਕਿਹਾ ਸੀ\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "ਮਨਪ੍ਰੀਤ ਨੇ ਡੈੱਡਲਾਈਨ ਬਾਰੇ ਕੀ ਕਿਹਾ ਸੀ"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 25.392239809036255
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਗਾਣਾ ਲਾਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "play"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"play\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "play"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.278217077255249
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਅਗਲਾ ਗਾਣਾ ਚਲਾਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "next"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"next\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "next"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.412506580352783
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਪਿਛਲਾ ਗਾਣਾ ਲਾਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "previous"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"previous\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "previous"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.404807329177856
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਗਾਣਾ ਬੰਦ ਕਰੋ",
+   "lang": "pa_guru",
+   "noise": "asr",
+   "tool": "music",
+   "gold": {
+    "action": "pause"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"stop\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "stop"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 15.239274978637695
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਮੈਟਾ ਨਾਲ ਗੱਲ ਕਰਾਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "meta"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"meta\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "meta"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.099570989608765
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਇਹ ਸੇਵ ਕਰ ਲਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "bookmark",
+   "gold": {},
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"what to look up\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "what to look up"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.654744863510132
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਅੱਜ ਦੀ ਅਪਡੇਟ ਦੱਸੋ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "briefing",
+   "gold": {},
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"ਅੱਜ ਦੀ ਅਪਡੇਟ\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "ਅੱਜ ਦੀ ਅਪਡੇਟ"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 18.536462783813477
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਬੱਸ ਕਰੋ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "stop",
+   "gold": {},
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.244186878204346
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਹੁਣ ਸੌਂ ਜਾਓ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "sleep",
+   "gold": {},
+   "raw": "{\"tool\":\"sleep\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "sleep",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.589705228805542
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਮੈਂ ਕੀ ਜਵਾਬ ਦੇਵਾਂ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "whisper",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.651181936264038
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਕੀ ਹਾਲ ਹੈ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.485175371170044
+  },
+  {
+   "bench": "indic",
+   "utterance": "ਸਤ ਸ੍ਰੀ ਅਕਾਲ ਐਡਿਥ",
+   "lang": "pa_guru",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.857986211776733
+  },
+  {
+   "bench": "indic",
+   "utterance": "ludhiana vich kal mausam kiddan da rahu",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "weather in ludhiana tomorrow"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"weather in ludhiana tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "weather in ludhiana tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.328466415405273
+  },
+  {
+   "bench": "indic",
+   "utterance": "thar di keemat pata karo",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "mahindra thar price"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"price of thar di\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "price of thar di"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.11674475669861
+  },
+  {
+   "bench": "indic",
+   "utterance": "chandigarh ton shimla kinni door aa",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "distance chandigarh to shimla"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"weather in chandigarh to shimla\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "weather in chandigarh to shimla"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 18.441004276275635
+  },
+  {
+   "bench": "indic",
+   "utterance": "edith nede koi pharmacy khulli aa",
+   "lang": "pa_rom",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "pharmacy near me open"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"best pharmacy near me\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "best pharmacy near me"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.742953538894653
+  },
+  {
+   "bench": "indic",
+   "utterance": "aj mera ki program aa",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"what to look up\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "what to look up"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.578936338424683
+  },
+  {
+   "bench": "indic",
+   "utterance": "kal meetings kinniyan ne",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "tomorrow"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.097163200378418
+  },
+  {
+   "bench": "indic",
+   "utterance": "parson main free haan",
+   "lang": "pa_rom",
+   "noise": "asr",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "day_after"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 15.64163327217102
+  },
+  {
+   "bench": "indic",
+   "utterance": "kal savere 9 vaje navneet naal call rakh do",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "call with navneet",
+    "day": "tomorrow",
+    "time": "09:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.42883849143982
+  },
+  {
+   "bench": "indic",
+   "utterance": "aitvaar nu sham 4 vaje gym da time paa do ik ghante da",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "gym",
+    "day": "sunday",
+    "time": "16:00",
+    "duration_min": 60
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"gym\",\"day\":\"today\",\"time\":\"16:00\",\"duration_min\":60}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "gym",
+     "day": "today",
+     "time": "16:00",
+     "duration_min": 60
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.389809131622314
+  },
+  {
+   "bench": "indic",
+   "utterance": "mangalvaar nu project review rakh do",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "time"
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"Mangalvaar Project Review\",\"day\":\"day_after\",\"time\":\"14:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "Mangalvaar Project Review",
+     "day": "day_after",
+     "time": "14:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 23.96500325202942
+  },
+  {
+   "bench": "indic",
+   "utterance": "yaad karaio ki aande liaune ne",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "buy eggs",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"aande liaune\",\"day\":\"\",\"time\":\"\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "aande liaune",
+     "day": "",
+     "time": ""
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 18.58205246925354
+  },
+  {
+   "bench": "indic",
+   "utterance": "kal sham 6 vaje mummy nu phone karna yaad karaio",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "call mom",
+    "day": "tomorrow",
+    "time": "18:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"Call mummy\",\"day\":\"tomorrow\",\"time\":\"18:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "Call mummy",
+     "day": "tomorrow",
+     "time": "18:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 21.110381841659546
+  },
+  {
+   "bench": "indic",
+   "utterance": "um raat 11 vaje laptop da backup laina reminder la do",
+   "lang": "pa_rom",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "back up my laptop",
+    "day": "",
+    "time": "23:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"backup laptop\",\"day\":\"day_after\",\"time\":\"23:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "backup laptop",
+     "day": "day_after",
+     "time": "23:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 20.80440092086792
+  },
+  {
+   "bench": "indic",
+   "utterance": "navi mail aayi aa",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "is:unread"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"navi mail aayi aa\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "navi mail aayi aa"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.370317697525024
+  },
+  {
+   "bench": "indic",
+   "utterance": "sukhman di mail aayi ke nahi",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:sukhman"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"sukhman email\"}<|im_end|>\n<|endoftext|>",
+   "pred": null,
+   "judged": {
+    "valid": false,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.05000329017639
+  },
+  {
+   "bench": "indic",
+   "utterance": "yuvraj nu mail karo ki report aj raat tak bhej davanga",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "yuvraj",
+    "subject": "Report by tonight",
+    "body": "I will send the report by tonight."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"yuvraj\",\"subject\":\"Report Deadline Reminder\",\"body\":\"Hello Yuvraj, Please send the report by tonight.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "yuvraj",
+     "subject": "Report Deadline Reminder",
+     "body": "Hello Yuvraj, Please send the report by tonight."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 23.801128387451172
+  },
+  {
+   "bench": "indic",
+   "utterance": "drive vichon meri marksheet labho",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "drive_search",
+   "gold": {
+    "query": "marksheet"
+   },
+   "raw": "{\"tool\":\"drive_search\",\"args\":{\"query\":\"marksheet\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "drive_search",
+    "args": {
+     "query": "marksheet"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.038806676864624
+  },
+  {
+   "bench": "indic",
+   "utterance": "mehak ne trip bare ki keha si",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "mehak trip"
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"mehak\",\"subject\":\"Trip details\",\"body\":\"Mehak, I heard you are planning a trip. Let me know if you need any help with arrangements.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "mehak",
+     "subject": "Trip details",
+     "body": "Mehak, I heard you are planning a trip. Let me know if you need any help with arrangements."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 27.08613681793213
+  },
+  {
+   "bench": "indic",
+   "utterance": "gaana laao",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "play"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"play\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "play"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.512319803237915
+  },
+  {
+   "bench": "indic",
+   "utterance": "agla gaana",
+   "lang": "pa_rom",
+   "noise": "asr",
+   "tool": "music",
+   "gold": {
+    "action": "next"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"next\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "next"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.19192624092102
+  },
+  {
+   "bench": "indic",
+   "utterance": "claude naal gall karao",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "claude"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.307693481445312
+  },
+  {
+   "bench": "indic",
+   "utterance": "eh save kar lo",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "bookmark",
+   "gold": {},
+   "raw": "{\"tool\":\"bookmark\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "bookmark",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.455670356750488
+  },
+  {
+   "bench": "indic",
+   "utterance": "bas karo yaar",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "stop",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.58706021308899
+  },
+  {
+   "bench": "indic",
+   "utterance": "main ki jawab deyan",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "whisper",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.65848183631897
+  },
+  {
+   "bench": "indic",
+   "utterance": "ki haal chaal aa",
+   "lang": "pa_rom",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.471048355102539
+  },
+  {
+   "bench": "v0",
+   "utterance": "what's the score in the india england test",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "india england test score"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"india england test cricket score\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "india england test cricket score"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.579731225967407
+  },
+  {
+   "bench": "v0",
+   "utterance": "look up how many calories are in a banana",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "calories in a banana"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"how many calories are in a banana\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "how many calories are in a banana"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.58143377304077
+  },
+  {
+   "bench": "v0",
+   "utterance": "who is the prime minister of canada right now",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "prime minister of canada"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"prime minister of canada right now\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "prime minister of canada right now"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.450653314590454
+  },
+  {
+   "bench": "v0",
+   "utterance": "find me the cheapest flight from amritsar to dubai",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "cheapest flight amritsar to dubai"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"cheapest flight from Amritsar to Dubai\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "cheapest flight from Amritsar to Dubai"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 18.46734356880188
+  },
+  {
+   "bench": "v0",
+   "utterance": "is the metro running late tonight in delhi",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "delhi metro timings tonight"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"metro running late tonight delhi\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "metro running late tonight delhi"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.339874267578125
+  },
+  {
+   "bench": "v0",
+   "utterance": "how tall is the burj khalifa",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "height of burj khalifa"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"height of Burj Khalifa\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "height of Burj Khalifa"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.330778121948242
+  },
+  {
+   "bench": "v0",
+   "utterance": "what time does the sun set today",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "sunset time today"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"sun set time today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "sun set time today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.782840490341187
+  },
+  {
+   "bench": "v0",
+   "utterance": "research the best noise cancelling headphones this year",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "best noise cancelling headphones"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"best noise cancelling headphones this year\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "best noise cancelling headphones this year"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.399067640304565
+  },
+  {
+   "bench": "v0",
+   "utterance": "what's trending on twitter right now",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "trending on twitter"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"what's trending on twitter right now\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "what's trending on twitter right now"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.691150188446045
+  },
+  {
+   "bench": "v0",
+   "utterance": "how do i reset my router",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "how to reset router"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"how to reset my router\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "how to reset my router"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.010250568389893
+  },
+  {
+   "bench": "v0",
+   "utterance": "tell me the latest on the fed interest rate decision",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "fed interest rate decision"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"latest on the fed interest rate decision\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "latest on the fed interest rate decision"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.610452890396118
+  },
+  {
+   "bench": "v0",
+   "utterance": "whats the aqi in chandigarh",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "aqi in chandigarh"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"aqi in chandigarh\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "aqi in chandigarh"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.64837670326233
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith search price of macbook air m5",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "price of macbook air m5"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"price of MacBook Air M5\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "price of MacBook Air M5"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.300081729888916
+  },
+  {
+   "bench": "v0",
+   "utterance": "um can you check if the pharmacy near me is open",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "pharmacy near me open"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"pharmacy near me hours\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "pharmacy near me hours"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.024088144302368
+  },
+  {
+   "bench": "v0",
+   "utterance": "hey edit who won the formula one race",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "formula one race winner"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"who won the most recent Formula One race\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "who won the most recent Formula One race"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 18.810632944107056
+  },
+  {
+   "bench": "v0",
+   "utterance": "google the recipe for butter chicken",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "butter chicken recipe"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"butter chicken recipe\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "butter chicken recipe"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.75156593322754
+  },
+  {
+   "bench": "v0",
+   "utterance": "eddie look up reviews for the pixel 11",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "pixel 11 reviews"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"reviews for the pixel 11\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "reviews for the pixel 11"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.7202889919281
+  },
+  {
+   "bench": "v0",
+   "utterance": "so what's the exchange rate for euro to rupee",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "euro to inr rate"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"exchange rate euro to rupee\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "exchange rate euro to rupee"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.331281661987305
+  },
+  {
+   "bench": "v0",
+   "utterance": "mumbai mein aaj barish hogi kya",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "mumbai rain today"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"mumbai weather forecast today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "mumbai weather forecast today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.003377199172974
+  },
+  {
+   "bench": "v0",
+   "utterance": "cricket world cup ka schedule dikhao",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "cricket world cup schedule"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 15.897432565689087
+  },
+  {
+   "bench": "v0",
+   "utterance": "chandigarh mein best momos kahan milte hain",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "best momos in chandigarh"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"best momos in Chandigarh\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "best momos in Chandigarh"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.756680965423584
+  },
+  {
+   "bench": "v0",
+   "utterance": "pata karo ki shatabdi express kitne baje chalti hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "shatabdi express timings"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"shatabdi express train departure time\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "shatabdi express train departure time"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.85901951789856
+  },
+  {
+   "bench": "v0",
+   "utterance": "silver ka rate kya chal raha hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "web_search",
+   "gold": {
+    "query": "silver rate today"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"silver rate today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "silver rate today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.37497591972351
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith yaar google karo nearest atm",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "nearest atm"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"nearest ATM near me\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "nearest ATM near me"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.560458660125732
+  },
+  {
+   "bench": "v0",
+   "utterance": "zara dekho amazon pe airpods ka price",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "airpods price on amazon"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"airpods price amazon\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "airpods price amazon"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.082208156585693
+  },
+  {
+   "bench": "v0",
+   "utterance": "aaj sensex kitna upar gaya",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "web_search",
+   "gold": {
+    "query": "sensex today"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"aaj sensex kitna upar gaya\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "aaj sensex kitna upar gaya"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 18.436384439468384
+  },
+  {
+   "bench": "v0",
+   "utterance": "what does my day look like",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.47724175453186
+  },
+  {
+   "bench": "v0",
+   "utterance": "am i busy tomorrow afternoon",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "tomorrow"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.020101308822632
+  },
+  {
+   "bench": "v0",
+   "utterance": "anything on my calendar for the rest of the week",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "week"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"day_after\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "day_after"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 16.109001874923706
+  },
+  {
+   "bench": "v0",
+   "utterance": "what have i got on the day after tomorrow",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "day_after"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"day_after\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "day_after"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.821320533752441
+  },
+  {
+   "bench": "v0",
+   "utterance": "when's my next meeting",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 15.907706022262573
+  },
+  {
+   "bench": "v0",
+   "utterance": "do i have any calls today",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.18538212776184
+  },
+  {
+   "bench": "v0",
+   "utterance": "go through my agenda for tomorrow",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "tomorrow"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.862256526947021
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith how packed is my week",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "week"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"day_after\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "day_after"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 15.935718536376953
+  },
+  {
+   "bench": "v0",
+   "utterance": "uh what's on the calender today",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.489347457885742
+  },
+  {
+   "bench": "v0",
+   "utterance": "is my schedule free tomorrow morning",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "tomorrow"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.86989974975586
+  },
+  {
+   "bench": "v0",
+   "utterance": "kal kitni meetings hain",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "tomorrow"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.782172918319702
+  },
+  {
+   "bench": "v0",
+   "utterance": "aaj mera din kaisa hai calendar mein",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.647141933441162
+  },
+  {
+   "bench": "v0",
+   "utterance": "is week kya kya scheduled hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "week"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 15.933146715164185
+  },
+  {
+   "bench": "v0",
+   "utterance": "parso koi call toh nahi hai na",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "day_after"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.388529539108276
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith aaj ke appointments bolo",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "today"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.654800176620483
+  },
+  {
+   "bench": "v0",
+   "utterance": "kal subah free hoon kya",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "calendar_read",
+   "gold": {
+    "day": "tomorrow"
+   },
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"tomorrow\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "tomorrow"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.827606678009033
+  },
+  {
+   "bench": "v0",
+   "utterance": "schedule a call with kabir tomorrow at 4 pm",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "call with kabir",
+    "day": "tomorrow",
+    "time": "16:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\",\"time\":\"16:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude",
+     "time": "16:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 19.039233684539795
+  },
+  {
+   "bench": "v0",
+   "utterance": "block an hour for deep work on friday at 10 am",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "deep work",
+    "day": "friday",
+    "time": "10:00",
+    "duration_min": 60
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"Deep Work\",\"day\":\"friday\",\"time\":\"10:00\",\"duration_min\":60}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "Deep Work",
+     "day": "friday",
+     "time": "10:00",
+     "duration_min": 60
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 22.563556909561157
+  },
+  {
+   "bench": "v0",
+   "utterance": "add investor meeting on monday at 11:30 am for 45 minutes",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "investor meeting",
+    "day": "monday",
+    "time": "11:30",
+    "duration_min": 45
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"investor meeting\",\"day\":\"monday\",\"time\":\"11:30 24h\",\"duration_min\":45}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "investor meeting",
+     "day": "monday",
+     "time": "11:30 24h",
+     "duration_min": 45
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 24.36941409111023
+  },
+  {
+   "bench": "v0",
+   "utterance": "put haircut on saturday at 6 in the evening",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "haircut",
+    "day": "saturday",
+    "time": "18:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"haircut\",\"day\":\"saturday\",\"time\":\"18:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "haircut",
+     "day": "saturday",
+     "time": "18:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.14379048347473
+  },
+  {
+   "bench": "v0",
+   "utterance": "create a meeting called design review today at 3:15 pm",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "design review",
+    "day": "today",
+    "time": "15:15",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"Design Review\",\"day\":\"today\",\"time\":\"15:15\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "Design Review",
+     "day": "today",
+     "time": "15:15",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 21.948293447494507
+  },
+  {
+   "bench": "v0",
+   "utterance": "set up dinner with meera day after tomorrow at 8 pm for two hours",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "dinner with meera",
+    "day": "day_after",
+    "time": "20:00",
+    "duration_min": 120
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"set up dinner with meera\",\"day\":\"day_after\",\"time\":\"20:00\",\"duration_min\":120}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "set up dinner with meera",
+     "day": "day_after",
+     "time": "20:00",
+     "duration_min": 120
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 24.38397192955017
+  },
+  {
+   "bench": "v0",
+   "utterance": "book physio on wednesday 9 am",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "physio",
+    "day": "wednesday",
+    "time": "09:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"book physio\",\"day\":\"wednesday\",\"time\":\"09:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "book physio",
+     "day": "wednesday",
+     "time": "09:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.501524448394775
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith put mock interview tomorrow at 7 pm",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "mock interview",
+    "day": "tomorrow",
+    "time": "19:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"mock interview\",\"day\":\"tomorrow\",\"time\":\"19:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "mock interview",
+     "day": "tomorrow",
+     "time": "19:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.084901094436646
+  },
+  {
+   "bench": "v0",
+   "utterance": "um add sprint planning on tuesday at 10 for an hour",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "sprint planning",
+    "day": "tuesday",
+    "time": "10:00",
+    "duration_min": 60
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"Sprint Planning\",\"day\":\"tomorrow\",\"time\":\"10:00\",\"duration_min\":60}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "Sprint Planning",
+     "day": "tomorrow",
+     "time": "10:00",
+     "duration_min": 60
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.861172437667847
+  },
+  {
+   "bench": "v0",
+   "utterance": "schedule badminton with jatin today at 6 30 pm",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "badminton with jatin",
+    "day": "today",
+    "time": "18:30",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"badminton with jatin\",\"day\":\"today\",\"time\":\"18:30\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "badminton with jatin",
+     "day": "today",
+     "time": "18:30",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 23.516033172607422
+  },
+  {
+   "bench": "v0",
+   "utterance": "calender add parents call sunday at 9 pm",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "parents call",
+    "day": "sunday",
+    "time": "21:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"parents call\",\"day\":\"sunday\",\"time\":\"21:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "parents call",
+     "day": "sunday",
+     "time": "21:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.476897478103638
+  },
+  {
+   "bench": "v0",
+   "utterance": "kal shaam 5 baje team meeting rakh do",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "team meeting",
+    "day": "tomorrow",
+    "time": "17:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"team meeting\",\"day\":\"day_after\",\"time\":\"17:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "team meeting",
+     "day": "day_after",
+     "time": "17:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.341930150985718
+  },
+  {
+   "bench": "v0",
+   "utterance": "friday ko subah 11 baje dentist ka appointment daalo",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "dentist appointment",
+    "day": "friday",
+    "time": "11:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"dentist appointment\",\"day\":\"friday\",\"time\":\"11:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "dentist appointment",
+     "day": "friday",
+     "time": "11:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.778090238571167
+  },
+  {
+   "bench": "v0",
+   "utterance": "aaj raat 9 baje movie night add karo do ghante ka",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "movie night",
+    "day": "today",
+    "time": "21:00",
+    "duration_min": 120
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"movie night\",\"day\":\"today\",\"time\":\"21:00\",\"duration_min\":120}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "movie night",
+     "day": "today",
+     "time": "21:00",
+     "duration_min": 120
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 22.787189722061157
+  },
+  {
+   "bench": "v0",
+   "utterance": "parso dopahar 2 baje client call schedule karo",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "client call",
+    "day": "day_after",
+    "time": "14:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"Client call\",\"day\":\"day_after\",\"time\":\"14:00 24h\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "Client call",
+     "day": "day_after",
+     "time": "14:00 24h",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 23.769702434539795
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith monday ko 10 baje standup rakh do",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "standup",
+    "day": "monday",
+    "time": "10:00",
+    "duration_min": 30
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"standup\",\"day\":\"monday\",\"time\":\"10:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "standup",
+     "day": "monday",
+     "time": "10:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 22.397950887680054
+  },
+  {
+   "bench": "v0",
+   "utterance": "kal subah 8 baje gym daal do ek ghante ka",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "calendar_add",
+   "gold": {
+    "title": "gym",
+    "day": "tomorrow",
+    "time": "08:00",
+    "duration_min": 60
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"Gym\",\"day\":\"tomorrow\",\"time\":\"08:00 24h\",\"duration_min\":60}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "Gym",
+     "day": "tomorrow",
+     "time": "08:00 24h",
+     "duration_min": 60
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 24.23186445236206
+  },
+  {
+   "bench": "v0",
+   "utterance": "remind me to call the bank",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "call the bank",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"bank\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "bank"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 15.96816086769104
+  },
+  {
+   "bench": "v0",
+   "utterance": "remind me tomorrow to return the library books",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "return the library books",
+    "day": "tomorrow",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"return library books\",\"day\":\"tomorrow\",\"time\":\"\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "return library books",
+     "day": "tomorrow",
+     "time": "",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 20.702780723571777
+  },
+  {
+   "bench": "v0",
+   "utterance": "set a reminder for 7 am to go for a run",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "go for a run",
+    "day": "",
+    "time": "07:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"go for a run\",\"day\":\"\",\"time\":\"07:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "go for a run",
+     "day": "",
+     "time": "07:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.177948474884033
+  },
+  {
+   "bench": "v0",
+   "utterance": "remind me on thursday at 5 pm to send the timesheet",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "send the timesheet",
+    "day": "thursday",
+    "time": "17:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"send timesheet\",\"day\":\"thursday\",\"time\":\"17:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "send timesheet",
+     "day": "thursday",
+     "time": "17:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.74685025215149
+  },
+  {
+   "bench": "v0",
+   "utterance": "don't let me forget to buy a gift for mom",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "buy a gift for mom",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"buy a gift for mom\",\"day\":\"\",\"time\":\"\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "buy a gift for mom",
+     "day": "",
+     "time": ""
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 18.71758008003235
+  },
+  {
+   "bench": "v0",
+   "utterance": "remind me to recharge my phone tonight at 10 pm",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "recharge my phone",
+    "day": "today",
+    "time": "22:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"recharge phone\",\"day\":\"tonight\",\"time\":\"22:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "recharge phone",
+     "day": "tonight",
+     "time": "22:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 20.795491456985474
+  },
+  {
+   "bench": "v0",
+   "utterance": "ping me at 3:45 pm today to leave for the airport",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "leave for the airport",
+    "day": "today",
+    "time": "15:45"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"leave for the airport\",\"day\":\"today\",\"time\":\"15:45\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "leave for the airport",
+     "day": "today",
+     "time": "15:45"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 21.70047354698181
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith remind me to feed the dog",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "feed the dog",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"feed the dog\",\"day\":\"\",\"time\":\"\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "feed the dog",
+     "day": "",
+     "time": "",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 21.296537160873413
+  },
+  {
+   "bench": "v0",
+   "utterance": "remained me to pay rent on monday",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "pay rent",
+    "day": "monday",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"pay rent\",\"day\":\"monday\",\"time\":\"\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "pay rent",
+     "day": "monday",
+     "time": "",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.23166275024414
+  },
+  {
+   "bench": "v0",
+   "utterance": "uh reminder to stretch at 4 pm",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "stretch",
+    "day": "",
+    "time": "16:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"stretch at 4 pm\",\"day\":\"\",\"time\":\"16:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "stretch at 4 pm",
+     "day": "",
+     "time": "16:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.564370155334473
+  },
+  {
+   "bench": "v0",
+   "utterance": "remind me two order groceries tomorrow morning at 9",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "order groceries",
+    "day": "tomorrow",
+    "time": "09:00"
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"two order groceries\",\"day\":\"tomorrow\",\"time\":\"09:00\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "two order groceries",
+     "day": "tomorrow",
+     "time": "09:00",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 22.853344440460205
+  },
+  {
+   "bench": "v0",
+   "utterance": "yaad dilana ki doodh lana hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "doodh lana",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"yaad dilana ki doodh lana hai\",\"day\":\"\",\"time\":\"\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "yaad dilana ki doodh lana hai",
+     "day": "",
+     "time": ""
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.370543718338013
+  },
+  {
+   "bench": "v0",
+   "utterance": "kal subah 7 baje yaad dilana medicine leni hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "medicine leni hai",
+    "day": "tomorrow",
+    "time": "07:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"take medicine\",\"day\":\"tomorrow\",\"time\":\"07:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "take medicine",
+     "day": "tomorrow",
+     "time": "07:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.665517568588257
+  },
+  {
+   "bench": "v0",
+   "utterance": "shaam 6 baje yaad dilana mummy ko call karna hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "mummy ko call karna hai",
+    "day": "",
+    "time": "18:00"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"mummy\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "mummy"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.552229166030884
+  },
+  {
+   "bench": "v0",
+   "utterance": "sunday ko yaad dila dena car wash karwani hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "car wash karwani hai",
+    "day": "sunday",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"car wash\",\"day\":\"sunday\",\"time\":\"\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "car wash",
+     "day": "sunday",
+     "time": "",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.35936951637268
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith reminder laga do bill bharna hai",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "bill bharna hai",
+    "day": "",
+    "time": ""
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"bill bharna hai\",\"day\":\"\",\"time\":\"\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "bill bharna hai",
+     "day": "",
+     "time": ""
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 18.546446800231934
+  },
+  {
+   "bench": "v0",
+   "utterance": "raat 11 baje yaad dilana alarm lagana hai",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "reminder_add",
+   "gold": {
+    "title": "alarm lagana hai",
+    "day": "",
+    "time": "23:00"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"raat 11 baje\",\"day\":\"day_after\",\"time\":\"23:00\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "raat 11 baje",
+     "day": "day_after",
+     "time": "23:00"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 22.48580002784729
+  },
+  {
+   "bench": "v0",
+   "utterance": "any unread emails",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "is:unread"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"unread emails\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "unread emails"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 15.967356443405151
+  },
+  {
+   "bench": "v0",
+   "utterance": "did i get anything from amazon",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:amazon"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"did i get anything from amazon\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "did i get anything from amazon"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.287543058395386
+  },
+  {
+   "bench": "v0",
+   "utterance": "find the email with my boarding pass",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "boarding pass"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"boarding pass\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "boarding pass"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.921196699142456
+  },
+  {
+   "bench": "v0",
+   "utterance": "has kabir replied to me",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:kabir"
+   },
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.478101015090942
+  },
+  {
+   "bench": "v0",
+   "utterance": "show emails from hdfc bank this week",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:hdfc bank newer_than:7d"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"hdfc bank emails this week\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "hdfc bank emails this week"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.832699060440063
+  },
+  {
+   "bench": "v0",
+   "utterance": "look for the mail about the internship offer",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "internship offer"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"internship offer\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "internship offer"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.32771873474121
+  },
+  {
+   "bench": "v0",
+   "utterance": "whats new in my inbox",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "is:unread"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"whats new in my inbox\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "whats new in my inbox"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.475552320480347
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith check male from meera",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:meera"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"male from meera\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "male from meera"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.606314420700073
+  },
+  {
+   "bench": "v0",
+   "utterance": "did linkedin send me something",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:linkedin"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"linkedin sent me something\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "linkedin sent me something"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.618380308151245
+  },
+  {
+   "bench": "v0",
+   "utterance": "koi important mail aaya hai kya",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "is:important newer_than:1d"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"important mail\"}<|im_end|>\n<|endoftext|>",
+   "pred": null,
+   "judged": {
+    "valid": false,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.1904354095459
+  },
+  {
+   "bench": "v0",
+   "utterance": "jatin ka email check karo",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "from:jatin"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"jatin\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "jatin"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.049738883972168
+  },
+  {
+   "bench": "v0",
+   "utterance": "inbox mein electricity bill wala mail dhundo",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "electricity bill"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"electricity bill\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "electricity bill"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.632442712783813
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith naye mail padho",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "gmail_search",
+   "gold": {
+    "query": "is:unread"
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"edith naye mail padho\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "edith naye mail padho"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.85191535949707
+  },
+  {
+   "bench": "v0",
+   "utterance": "email kabir that the demo is ready",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "kabir",
+    "subject": "Demo is ready",
+    "body": "The demo is ready."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"kabir\",\"subject\":\"Demo ready\",\"body\":\"The demo is ready.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "kabir",
+     "subject": "Demo ready",
+     "body": "The demo is ready."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 20.690083980560303
+  },
+  {
+   "bench": "v0",
+   "utterance": "write to meera saying i'll join the call five minutes late",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "meera",
+    "subject": "Joining late",
+    "body": "I'll join the call five minutes late."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"meera\",\"subject\":\"Joining the call\",\"body\":\"I'll join the call five minutes late.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "meera",
+     "subject": "Joining the call",
+     "body": "I'll join the call five minutes late."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 22.80175542831421
+  },
+  {
+   "bench": "v0",
+   "utterance": "draft a mail to my landlord saying the tap is leaking",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "my landlord",
+    "subject": "Tap leaking",
+    "body": "The tap is leaking."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"landlord\",\"subject\":\"Leaking tap\",\"body\":\"The tap is leaking.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "landlord",
+     "subject": "Leaking tap",
+     "body": "The tap is leaking."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 21.058279037475586
+  },
+  {
+   "bench": "v0",
+   "utterance": "send an email to hr asking for my salary slip",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "hr",
+    "subject": "Salary slip",
+    "body": "Could you send me my salary slip?"
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"hr\",\"subject\":\"Salary Slip Request\",\"body\":\"Dear HR Team, I would like to request my salary slip for the current period. Please find my details below: Name: [Your Name], Employee ID: [Your ID], Date of Joining: [Your Joining Date]. Thank you for your assistance.\"}",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "hr",
+     "subject": "Salary Slip Request",
+     "body": "Dear HR Team, I would like to request my salary slip for the current period. Please find my details below: Name: [Your Name], Employee ID: [Your ID], Date of Joining: [Your Joining Date]. Thank you for your assistance."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 37.1949462890625
+  },
+  {
+   "bench": "v0",
+   "utterance": "mail jatin@gmail.com that the slides are uploaded",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "jatin@gmail.com",
+    "subject": "Slides uploaded",
+    "body": "The slides are uploaded."
+   },
+   "raw": "{\"tool\":\"gmail_search\",\"args\":{\"query\":\"jatin gmail upload slides\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "gmail_search",
+    "args": {
+     "query": "jatin gmail upload slides"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.12692379951477
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith email the team that standup is cancelled today",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "email_draft",
+   "gold": {
+    "to": "the team",
+    "subject": "Standup cancelled today",
+    "body": "Standup is cancelled today."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"the team\",\"subject\":\"Standup cancelled today\",\"body\":\"The standup meeting has been cancelled for today.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "the team",
+     "subject": "Standup cancelled today",
+     "body": "The standup meeting has been cancelled for today."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 22.933034420013428
+  },
+  {
+   "bench": "v0",
+   "utterance": "uh write an email to professor sharma asking for an extension",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "email_draft",
+   "gold": {
+    "to": "professor sharma",
+    "subject": "Extension request",
+    "body": "Could I please get an extension?"
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"professor sharma\",\"subject\":\"Extension Request\",\"body\":\"Dear Professor Sharma, I hope this email finds you well. I am writing to kindly request an extension for my upcoming assignment due on [date]. I have been working on it and would appreciate your approval if p",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "professor sharma",
+     "subject": "Extension Request",
+     "body": "Dear Professor Sharma, I hope this email finds you well. I am writing to kindly request an extension for my upcoming assignment due on [date]. I have been working on it and would appreciate your approval if possible. Thank you for your understanding."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 36.50392460823059
+  },
+  {
+   "bench": "v0",
+   "utterance": "kabir ko mail karo ki kal ki meeting cancel hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "kabir",
+    "subject": "Kal ki meeting cancel",
+    "body": "Kal ki meeting cancel hai."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"kabir\",\"subject\":\"Meeting Cancelled - Kal\",\"body\":\"Hi Kabir, kal ki meeting cancel ho gayi hai. Please update your schedule accordingly.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "kabir",
+     "subject": "Meeting Cancelled - Kal",
+     "body": "Hi Kabir, kal ki meeting cancel ho gayi hai. Please update your schedule accordingly."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 26.459397792816162
+  },
+  {
+   "bench": "v0",
+   "utterance": "meera ko email bhejo ki report ready hai",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "email_draft",
+   "gold": {
+    "to": "meera",
+    "subject": "Report ready",
+    "body": "Report ready hai."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"meera\",\"subject\":\"Report Ready\",\"body\":\"The report is ready.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "meera",
+     "subject": "Report Ready",
+     "body": "The report is ready."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": false,
+    "success": false
+   },
+   "latency": 20.64896273612976
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith client ko mail likho ki invoice bhej diya hai",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "email_draft",
+   "gold": {
+    "to": "client",
+    "subject": "Invoice bhej diya",
+    "body": "Invoice bhej diya hai."
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"edith client\",\"subject\":\"Invoice Sent\",\"body\":\"Dear Client, Please find attached the invoice for your reference. Thank you for your business.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "edith client",
+     "subject": "Invoice Sent",
+     "body": "Dear Client, Please find attached the invoice for your reference. Thank you for your business."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 25.58340549468994
+  },
+  {
+   "bench": "v0",
+   "utterance": "open my tax documents from drive",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "drive_search",
+   "gold": {
+    "query": "tax documents"
+   },
+   "raw": "{\"tool\":\"drive_search\",\"args\":{\"query\":\"tax documents\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "drive_search",
+    "args": {
+     "query": "tax documents"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.096073389053345
+  },
+  {
+   "bench": "v0",
+   "utterance": "find the hackathon presentation in google drive",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "drive_search",
+   "gold": {
+    "query": "hackathon presentation"
+   },
+   "raw": "{\"tool\":\"drive_search\",\"args\":{\"query\":\"hackathon presentation\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "drive_search",
+    "args": {
+     "query": "hackathon presentation"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.351157903671265
+  },
+  {
+   "bench": "v0",
+   "utterance": "where did i save the rent agreement",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "drive_search",
+   "gold": {
+    "query": "rent agreement"
+   },
+   "raw": "{\"tool\":\"memory_search\",\"args\":{\"query\":\"where did i save the rent agreement\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "memory_search",
+    "args": {
+     "query": "where did i save the rent agreement"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.83480715751648
+  },
+  {
+   "bench": "v0",
+   "utterance": "pull up my passport scan",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "drive_search",
+   "gold": {
+    "query": "passport scan"
+   },
+   "raw": "{\"tool\":\"memory_search\",\"args\":{\"query\":\"passport scan\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "memory_search",
+    "args": {
+     "query": "passport scan"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.082651138305664
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith search my drive for the q3 report",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "drive_search",
+   "gold": {
+    "query": "q3 report"
+   },
+   "raw": "{\"tool\":\"drive_search\",\"args\":{\"query\":\"Q3 report\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "drive_search",
+    "args": {
+     "query": "Q3 report"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.280272722244263
+  },
+  {
+   "bench": "v0",
+   "utterance": "drive mein meri marksheet dhundo",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "drive_search",
+   "gold": {
+    "query": "marksheet"
+   },
+   "raw": "{\"tool\":\"drive_search\",\"args\":{\"query\":\"meri marksheet\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "drive_search",
+    "args": {
+     "query": "meri marksheet"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 17.02088475227356
+  },
+  {
+   "bench": "v0",
+   "utterance": "google drive se mera cv nikalo",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "drive_search",
+   "gold": {
+    "query": "cv"
+   },
+   "raw": "{\"tool\":\"drive_search\",\"args\":{\"query\":\"CV\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "drive_search",
+    "args": {
+     "query": "CV"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.055001974105835
+  },
+  {
+   "bench": "v0",
+   "utterance": "what did kabir say about the launch date",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "kabir launch date"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"what did kabir say about the launch date\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "what did kabir say about the launch date"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 18.632761001586914
+  },
+  {
+   "bench": "v0",
+   "utterance": "what was the name of the cafe meera recommended",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "meera cafe"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"name of the cafe meera recommended\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "name of the cafe meera recommended"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.89535140991211
+  },
+  {
+   "bench": "v0",
+   "utterance": "what did i promise to do in the last meeting",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "meeting promise"
+   },
+   "raw": "{\"tool\":\"clarify\",\"args\":{\"missing\":\"title\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "clarify",
+    "args": {
+     "missing": "title"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 15.767592906951904
+  },
+  {
+   "bench": "v0",
+   "utterance": "remind me what the doctor said earlier",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "doctor"
+   },
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"doctor's advice\",\"day\":\"\",\"time\":\"\",\"missing\":\"title\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "doctor's advice",
+     "day": "",
+     "time": "",
+     "missing": "title"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 19.213400840759277
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith what did we decide about the pricing",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "memory_search",
+   "gold": {
+    "query": "pricing decision"
+   },
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.728970766067505
+  },
+  {
+   "bench": "v0",
+   "utterance": "jatin ne budget ke baare mein kya bola tha",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "jatin budget"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"jatin ne budget ke baare mein kya bola tha\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "jatin ne budget ke baare mein kya bola tha"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 19.811437606811523
+  },
+  {
+   "bench": "v0",
+   "utterance": "abhi call mein kya baat hui thi",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "memory_search",
+   "gold": {
+    "query": "call"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.479398488998413
+  },
+  {
+   "bench": "v0",
+   "utterance": "play some music",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "play"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"play\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "play"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.317327737808228
+  },
+  {
+   "bench": "v0",
+   "utterance": "hold the music",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "pause"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"pause\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "pause"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.295288801193237
+  },
+  {
+   "bench": "v0",
+   "utterance": "skip to the next track",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "next"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"next\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "next"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.302502155303955
+  },
+  {
+   "bench": "v0",
+   "utterance": "play that last song again",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "previous"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"previous\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "previous"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.350953102111816
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith pause it",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "music",
+   "gold": {
+    "action": "pause"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"pause\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "pause"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.246837377548218
+  },
+  {
+   "bench": "v0",
+   "utterance": "next one",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "music",
+   "gold": {
+    "action": "next"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"next\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "next"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.284327745437622
+  },
+  {
+   "bench": "v0",
+   "utterance": "gaane chala do",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "play"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"next\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "next"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": false,
+    "text": true,
+    "success": false
+   },
+   "latency": 15.327842950820923
+  },
+  {
+   "bench": "v0",
+   "utterance": "music rok do",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "music",
+   "gold": {
+    "action": "pause"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"pause\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "pause"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.453989267349243
+  },
+  {
+   "bench": "v0",
+   "utterance": "pichla gaana lagao",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "music",
+   "gold": {
+    "action": "previous"
+   },
+   "raw": "{\"tool\":\"music\",\"args\":{\"action\":\"previous\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "music",
+    "args": {
+     "action": "previous"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.543274641036987
+  },
+  {
+   "bench": "v0",
+   "utterance": "i want to talk to claude",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "claude"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.55783486366272
+  },
+  {
+   "bench": "v0",
+   "utterance": "get chatgpt on the line",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "chatgpt"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"chatgpt\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "chatgpt"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.961071491241455
+  },
+  {
+   "bench": "v0",
+   "utterance": "edith patch me through to clawed",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "claude"
+   },
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"edith patch clawed\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "edith patch clawed"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 19.49371910095215
+  },
+  {
+   "bench": "v0",
+   "utterance": "open chat g p t",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "chatgpt"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"chatgpt\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "chatgpt"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.896020650863647
+  },
+  {
+   "bench": "v0",
+   "utterance": "claude ko call lagao",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "call_assistant",
+   "gold": {
+    "who": "claude"
+   },
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"claude\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "claude"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 16.37478756904602
+  },
+  {
+   "bench": "v0",
+   "utterance": "what do i say back to him",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "whisper",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 15.07350206375122
+  },
+  {
+   "bench": "v0",
+   "utterance": "give me a smart reply",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "whisper",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.731916904449463
+  },
+  {
+   "bench": "v0",
+   "utterance": "isko kya jawab doon",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "whisper",
+   "gold": {},
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"what to say in Hindi to someone asking for advice\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "what to say in Hindi to someone asking for advice"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 19.15705966949463
+  },
+  {
+   "bench": "v0",
+   "utterance": "save that",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "bookmark",
+   "gold": {},
+   "raw": "{\"tool\":\"bookmark\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "bookmark",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.630788564682007
+  },
+  {
+   "bench": "v0",
+   "utterance": "mark this part of the conversation",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "bookmark",
+   "gold": {},
+   "raw": "{\"tool\":\"bookmark\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "bookmark",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.62693738937378
+  },
+  {
+   "bench": "v0",
+   "utterance": "yeh yaad rakhna",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "bookmark",
+   "gold": {},
+   "raw": "{\"tool\":\"reminder_add\",\"args\":{\"title\":\"yeh yaad rakhna\",\"day\":\"\",\"time\":\"\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "reminder_add",
+    "args": {
+     "title": "yeh yaad rakhna",
+     "day": "",
+     "time": ""
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 19.686752557754517
+  },
+  {
+   "bench": "v0",
+   "utterance": "catch me up on everything",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "briefing",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.747811079025269
+  },
+  {
+   "bench": "v0",
+   "utterance": "give me the daily rundown",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "briefing",
+   "gold": {},
+   "raw": "{\"tool\":\"calendar_read\",\"args\":{\"day\":\"today\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_read",
+    "args": {
+     "day": "today"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 15.833789825439453
+  },
+  {
+   "bench": "v0",
+   "utterance": "aaj ki briefing do",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "briefing",
+   "gold": {},
+   "raw": "{\"tool\":\"briefing\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "briefing",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 15.08712363243103
+  },
+  {
+   "bench": "v0",
+   "utterance": "you can rest now edith",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "sleep",
+   "gold": {},
+   "raw": "{\"tool\":\"sleep\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "sleep",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.491700410842896
+  },
+  {
+   "bench": "v0",
+   "utterance": "that's all for now go to sleep",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "sleep",
+   "gold": {},
+   "raw": "{\"tool\":\"sleep\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "sleep",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.506088733673096
+  },
+  {
+   "bench": "v0",
+   "utterance": "chalo ab so jao",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "sleep",
+   "gold": {},
+   "raw": "{\"tool\":\"call_assistant\",\"args\":{\"who\":\"chatgpt\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "call_assistant",
+    "args": {
+     "who": "chatgpt"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.656493663787842
+  },
+  {
+   "bench": "v0",
+   "utterance": "okay stop",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "stop",
+   "gold": {},
+   "raw": "{\"tool\":\"stop\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "stop",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.393725633621216
+  },
+  {
+   "bench": "v0",
+   "utterance": "forget it",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "stop",
+   "gold": {},
+   "raw": "{\"tool\":\"stop\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "stop",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.444205522537231
+  },
+  {
+   "bench": "v0",
+   "utterance": "bas karo",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "stop",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.472583770751953
+  },
+  {
+   "bench": "v0",
+   "utterance": "what's the capital of australia",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"capital of australia\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "capital of australia"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.258732557296753
+  },
+  {
+   "bench": "v0",
+   "utterance": "i'm nervous about my presentation",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.52721619606018
+  },
+  {
+   "bench": "v0",
+   "utterance": "explain what an api is in one line",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"explain what an api is in one line\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "explain what an api is in one line"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.895152807235718
+  },
+  {
+   "bench": "v0",
+   "utterance": "how many grams in a kilo",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"how many grams in a kilo\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "how many grams in a kilo"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 17.091843128204346
+  },
+  {
+   "bench": "v0",
+   "utterance": "you're doing great edith",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.391935110092163
+  },
+  {
+   "bench": "v0",
+   "utterance": "tell me something interesting",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"web_search\",\"args\":{\"query\":\"interesting facts about the universe\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "web_search",
+    "args": {
+     "query": "interesting facts about the universe"
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 16.958014726638794
+  },
+  {
+   "bench": "v0",
+   "utterance": "mujhe neend nahi aa rahi",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"sleep\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "sleep",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 14.589381456375122
+  },
+  {
+   "bench": "v0",
+   "utterance": "ek motivational line bolo",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.533276319503784
+  },
+  {
+   "bench": "v0",
+   "utterance": "thank you yaar",
+   "lang": "hi",
+   "noise": "asr",
+   "tool": "chat",
+   "gold": {},
+   "raw": "{\"tool\":\"chat\",\"args\":{}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "chat",
+    "args": {}
+   },
+   "judged": {
+    "valid": true,
+    "tool": true,
+    "slots": true,
+    "text": true,
+    "success": true
+   },
+   "latency": 14.572910785675049
+  },
+  {
+   "bench": "v0",
+   "utterance": "schedule a meeting with kabir tomorrow",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "time"
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"meeting with kabir\",\"day\":\"tomorrow\",\"time\":\"\",\"duration_min\":60}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "meeting with kabir",
+     "day": "tomorrow",
+     "time": "",
+     "duration_min": 60
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 21.225537538528442
+  },
+  {
+   "bench": "v0",
+   "utterance": "send an email saying i'm sick today",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "recipient"
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"\",\"subject\":\"I'm sick today\",\"body\":\"I'm feeling unwell today and will be resting.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "",
+     "subject": "I'm sick today",
+     "body": "I'm feeling unwell today and will be resting."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 22.171390056610107
+  },
+  {
+   "bench": "v0",
+   "utterance": "add lunch on friday to my calendar",
+   "lang": "en",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "time"
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"add lunch\",\"day\":\"friday\",\"time\":\"\",\"duration_min\":0}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "add lunch",
+     "day": "friday",
+     "time": "",
+     "duration_min": 0
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 20.166054248809814
+  },
+  {
+   "bench": "v0",
+   "utterance": "write a mail saying thanks for everything",
+   "lang": "en",
+   "noise": "asr",
+   "tool": "clarify",
+   "gold": {
+    "missing": "recipient"
+   },
+   "raw": "{\"tool\":\"email_draft\",\"args\":{\"to\":\"\",\"subject\":\"Thank you\",\"body\":\"Thank you for everything.\"}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "email_draft",
+    "args": {
+     "to": "",
+     "subject": "Thank you",
+     "body": "Thank you for everything."
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 19.72948384284973
+  },
+  {
+   "bench": "v0",
+   "utterance": "kal client meeting rakh do",
+   "lang": "hi",
+   "noise": "clean",
+   "tool": "clarify",
+   "gold": {
+    "missing": "time"
+   },
+   "raw": "{\"tool\":\"calendar_add\",\"args\":{\"title\":\"client meeting\",\"day\":\"tomorrow\",\"time\":\"14:00\",\"duration_min\":60}}<|im_end|>\n<|endoftext|>",
+   "pred": {
+    "tool": "calendar_add",
+    "args": {
+     "title": "client meeting",
+     "day": "tomorrow",
+     "time": "14:00",
+     "duration_min": 60
+    }
+   },
+   "judged": {
+    "valid": true,
+    "tool": false,
+    "slots": false,
+    "text": false,
+    "success": false
+   },
+   "latency": 22.381263971328735
+  }
+ ]
+}

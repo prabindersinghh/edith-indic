@@ -1,0 +1,16 @@
+{
+ "id": "prabindersingh/edith-eval-v4-inapp",
+ "title": "edith-eval-v4-inapp",
+ "code_file": "run.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "prabindersingh/edith-indic-code",
+  "prabindersingh/edith-tiny-v4-hf"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}

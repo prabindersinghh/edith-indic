@@ -1,0 +1,4 @@
+{"id": "prabindersingh/edith-indic-baselines", "title": "edith-indic-baselines", "code_file": "run.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
+ "dataset_sources": ["prabindersingh/edith-indic-code", "prabindersingh/edith-tiny-v4-hf", "prabindersingh/edith-small-v2"],
+ "competition_sources": [], "kernel_sources": [], "machine_shape": "NvidiaTeslaP100"}

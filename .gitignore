@@ -1,0 +1,15 @@
+.env
+*.env
+__pycache__/
+models/
+baselines/
+kaggle/*_ds/
+kaggle/v4_upload.log
+results/k_*/
+seeds/
+train/
+train2/
+runs.log
+*.log
+assets/fonts/
+wait_download.py

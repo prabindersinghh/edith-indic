@@ -1,0 +1,16 @@
+{
+ "id": "prabindersingh/edith-eval-indic-run2",
+ "title": "edith-eval-indic-run2",
+ "code_file": "run.py",
+ "language": "python",
+ "kernel_type": "script",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": true,
+ "dataset_sources": [
+  "prabindersingh/edith-indic-code",
+  "prabindersingh/edith-indic-run2"
+ ],
+ "competition_sources": [],
+ "kernel_sources": []
+}
